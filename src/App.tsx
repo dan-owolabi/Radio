@@ -1,5 +1,6 @@
 import RotateDeviceOverlay from './components/RotateDeviceOverlay'
 import AppShell from './components/AppShell'
+import Sidebar from './components/Sidebar'
 import FrequencyDisplay from './components/FrequencyDisplay'
 import TuningScale from './components/TuningScale'
 import StationList from './components/StationList'
@@ -88,6 +89,9 @@ function App() {
 
   return (
     <RotateDeviceOverlay>
+      <div className="hidden md:flex h-screen">
+        <Sidebar />
+      </div>
       <AppShell>
         {/* Left Panel - Independent Part */}
         <div className="flex-[0.55] min-w-[700px] max-md:flex-none max-md:min-w-0 max-md:w-full flex flex-col bg-[#1E1E1E] rounded-l-[2.5rem] max-md:rounded-l-none max-md:rounded-t-[1.5rem] overflow-hidden border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.5)]">
