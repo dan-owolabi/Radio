@@ -1,16 +1,5 @@
 import { useState } from 'react'
 
-type NavSection = 'main' | 'more' | 'account'
-
-interface NavItem {
-  id: string
-  label: string
-  icon: React.ReactNode
-  section: NavSection
-  hasDropdown?: boolean
-  subItems?: { id: string; label: string }[]
-}
-
 const ChevronDown = () => (
   <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
     <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />

@@ -1,0 +1,6 @@
+{
+  "name": "cashonrails-dashboard",
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "framework": "vite"
+}
